@@ -25,7 +25,7 @@ I've been building for the web since 2012. Right now that means [Dimensions](htt
 - 🦀 **Learning** enough Rust to stop fighting the borrow checker in public
 - 🍅 **Growing** tomatoes, three kinds of mint and one stubborn fig tree
   <!-- ACTIVITY:START -->
-- 🌱 **Recently pushed** to [feedrico](https://github.com/viberfasend/feedrico), [scroll-effects](https://github.com/andi1984/scroll-effects) and [andi1984-api](https://github.com/andi1984/andi1984-api)
+- 🌱 **Recently pushed** to [claude-marketplace](https://github.com/andi1984/claude-marketplace), [feedrico](https://github.com/viberfasend/feedrico) and [scroll-effects](https://github.com/andi1984/scroll-effects)
   <!-- ACTIVITY:END -->
 
 ### Things I've built
