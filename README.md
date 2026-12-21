@@ -25,7 +25,7 @@ I've been building for the web since 2012. Right now that means [Dimensions](htt
 - 🦀 **Learning** enough Rust to stop fighting the borrow checker in public
 - 🍅 **Growing** tomatoes, three kinds of mint and one stubborn fig tree
   <!-- ACTIVITY:START -->
-- 🌱 **Recently pushed** to [clubpub](https://github.com/viberfasend/clubpub), [clubpub-web](https://github.com/viberfasend/clubpub-web) and [primico](https://github.com/viberfasend/primico)
+- 🌱 **Recently pushed** to [primico](https://github.com/viberfasend/primico), [clubpub](https://github.com/viberfasend/clubpub) and [clubpub-web](https://github.com/viberfasend/clubpub-web)
   <!-- ACTIVITY:END -->
 
 ### Things I've built
